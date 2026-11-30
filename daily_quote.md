@@ -1,6 +1,6 @@
 ### Quote of the Day 🌟
-> "Do not dwell in the past, do not dream of the future, concentrate the mind on the present moment."
+> "A good stance and posture reflect a proper state of mind."
 
-- **Buddha**
+- **Morihei Ueshiba**
 
-_Last updated on: Sun Nov 29 17:03:09 WIB 2026_
+_Last updated on: Mon Nov 30 18:20:43 WIB 2026_
