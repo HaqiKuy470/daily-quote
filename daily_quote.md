@@ -1,6 +1,6 @@
 ### Quote of the Day 🌟
-> "A good stance and posture reflect a proper state of mind."
+> "We can know only that we know nothing. And that is the highest degree of human wisdom."
 
-- **Morihei Ueshiba**
+- **Leo Tolstoy**
 
-_Last updated on: Mon Nov 30 18:20:43 WIB 2026_
+_Last updated on: Wed Dec  2 01:56:58 WIB 2026_
