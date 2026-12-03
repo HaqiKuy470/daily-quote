@@ -1,6 +1,6 @@
 ### Quote of the Day 🌟
-> "We can know only that we know nothing. And that is the highest degree of human wisdom."
+> "Be as simple as you can be; you will be astonished to see how uncomplicated and happy your life can become."
 
-- **Leo Tolstoy**
+- **Paramahansa Yogananda**
 
-_Last updated on: Wed Dec  2 01:56:58 WIB 2026_
+_Last updated on: Thu Dec  3 07:08:31 WIB 2026_
