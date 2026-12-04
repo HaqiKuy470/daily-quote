@@ -1,6 +1,6 @@
 ### Quote of the Day 🌟
-> "Be as simple as you can be; you will be astonished to see how uncomplicated and happy your life can become."
+> "If you carry joy in your heart, you can heal any moment."
 
-- **Paramahansa Yogananda**
+- **Neale Donald Walsch**
 
-_Last updated on: Thu Dec  3 07:08:31 WIB 2026_
+_Last updated on: Fri Dec  4 09:59:12 WIB 2026_
