@@ -1,6 +1,6 @@
 ### Quote of the Day 🌟
-> "If you carry joy in your heart, you can heal any moment."
+> "We must learn to live together as brothers or perish together as fools."
 
-- **Neale Donald Walsch**
+- **Martin Luther King, Jr.**
 
-_Last updated on: Fri Dec  4 09:59:12 WIB 2026_
+_Last updated on: Sat Dec  5 17:25:37 WIB 2026_
