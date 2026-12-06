@@ -1,6 +1,6 @@
 ### Quote of the Day 🌟
-> "We must learn to live together as brothers or perish together as fools."
+> "No need to hurry. No need to sparkle. No need to be anybody but oneself."
 
-- **Martin Luther King, Jr.**
+- **Virginia Woolf**
 
-_Last updated on: Sat Dec  5 17:25:37 WIB 2026_
+_Last updated on: Sun Dec  6 17:07:37 WIB 2026_
