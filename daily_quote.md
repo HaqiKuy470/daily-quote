@@ -1,6 +1,6 @@
 ### Quote of the Day 🌟
-> "No need to hurry. No need to sparkle. No need to be anybody but oneself."
+> "Man should fear never beginning to live."
 
-- **Virginia Woolf**
+- **Marcus Aurelius**
 
-_Last updated on: Sun Dec  6 17:07:37 WIB 2026_
+_Last updated on: Mon Dec  7 18:14:25 WIB 2026_
