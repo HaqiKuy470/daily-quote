@@ -1,6 +1,6 @@
 ### Quote of the Day 🌟
-> "One beam, no matter how big, cannot support an entire house on its own."
+> "The secret of happiness, you see, is not found in seeking more, but in developing the capacity to enjoy less."
 
-- **Chinese Proverb**
+- **Dan Millman**
 
-_Last updated on: Tue Dec  8 19:59:03 WIB 2026_
+_Last updated on: Wed Dec  9 21:32:48 WIB 2026_
