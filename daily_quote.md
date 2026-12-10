@@ -1,6 +1,6 @@
 ### Quote of the Day 🌟
-> "The secret of happiness, you see, is not found in seeking more, but in developing the capacity to enjoy less."
+> "Before anything else, preparation is the key to success."
 
-- **Dan Millman**
+- **Alexander Graham Bell**
 
-_Last updated on: Wed Dec  9 21:32:48 WIB 2026_
+_Last updated on: Thu Dec 10 23:38:07 WIB 2026_
