@@ -1,6 +1,6 @@
 ### Quote of the Day 🌟
-> "Before anything else, preparation is the key to success."
+> "Just as true humor is laughter at oneself, true humanity is knowledge of oneself."
 
-- **Alexander Graham Bell**
+- **Alan Watts**
 
-_Last updated on: Thu Dec 10 23:38:07 WIB 2026_
+_Last updated on: Sat Dec 12 00:53:13 WIB 2026_
