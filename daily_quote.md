@@ -1,6 +1,6 @@
 ### Quote of the Day 🌟
-> "Just as true humor is laughter at oneself, true humanity is knowledge of oneself."
+> "Many roads lead to the path, but basically there are only two: reason and practice."
 
-- **Alan Watts**
+- **Bodhidharma**
 
-_Last updated on: Sat Dec 12 00:53:13 WIB 2026_
+_Last updated on: Sat Dec 12 23:43:41 WIB 2026_
