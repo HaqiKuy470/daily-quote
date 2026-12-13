@@ -1,6 +1,6 @@
 ### Quote of the Day 🌟
-> "Many roads lead to the path, but basically there are only two: reason and practice."
+> "The fact of the matter is that there will be nothing learned from any challenge in which we don't try our hardest."
 
-- **Bodhidharma**
+- **Josh Waitzkin**
 
-_Last updated on: Sat Dec 12 23:43:41 WIB 2026_
+_Last updated on: Sun Dec 13 22:45:51 WIB 2026_
