@@ -1,6 +1,6 @@
 ### Quote of the Day 🌟
-> "One of the first signs of the beginning of understanding is the wish to die."
+> "Difficult roads often lead to beautiful destinations."
 
-- **Franz Kafka**
+- **Unknown**
 
-_Last updated on: Tue Dec 15 00:06:10 WIB 2026_
+_Last updated on: Wed Dec 16 04:26:00 WIB 2026_
