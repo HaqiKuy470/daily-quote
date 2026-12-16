@@ -1,6 +1,6 @@
 ### Quote of the Day 🌟
-> "Difficult roads often lead to beautiful destinations."
+> "What worries you, masters you."
 
-- **Unknown**
+- **John Locke**
 
-_Last updated on: Wed Dec 16 04:26:00 WIB 2026_
+_Last updated on: Wed Dec 16 20:19:22 WIB 2026_
