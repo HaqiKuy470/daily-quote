@@ -1,6 +1,6 @@
 ### Quote of the Day 🌟
-> "Short cuts make long delays."
+> "Be still when you have nothing to say; when genuine passion moves you, say what you've got to say, and say it hot."
 
-- **J.R.R. Tolkien**
+- **D. H. Lawrence**
 
-_Last updated on: Thu Dec 17 15:15:37 WIB 2026_
+_Last updated on: Fri Dec 18 14:55:16 WIB 2026_
