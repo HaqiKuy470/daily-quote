@@ -1,6 +1,6 @@
 ### Quote of the Day 🌟
-> "Be still when you have nothing to say; when genuine passion moves you, say what you've got to say, and say it hot."
+> "The ego wants to go fast. The soul needs to go slow."
 
-- **D. H. Lawrence**
+- **Maxime Lagace**
 
-_Last updated on: Fri Dec 18 14:55:16 WIB 2026_
+_Last updated on: Sat Dec 19 14:38:32 WIB 2026_
