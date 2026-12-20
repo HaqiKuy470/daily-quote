@@ -1,6 +1,6 @@
 ### Quote of the Day 🌟
-> "The ego wants to go fast. The soul needs to go slow."
+> "To know your Enemy, you must become your Enemy."
 
-- **Maxime Lagace**
+- **Sun Tzu**
 
-_Last updated on: Sat Dec 19 14:38:32 WIB 2026_
+_Last updated on: Sun Dec 20 14:47:58 WIB 2026_
