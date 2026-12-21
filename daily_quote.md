@@ -1,6 +1,6 @@
 ### Quote of the Day 🌟
-> "To know your Enemy, you must become your Enemy."
+> "Tomorrow is only found in the calendar of fools."
 
-- **Sun Tzu**
+- **Og Mandino**
 
-_Last updated on: Sun Dec 20 14:47:58 WIB 2026_
+_Last updated on: Mon Dec 21 15:38:35 WIB 2026_
