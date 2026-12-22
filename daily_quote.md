@@ -1,6 +1,6 @@
 ### Quote of the Day 🌟
-> "Tomorrow is only found in the calendar of fools."
+> "To seek greatness is the only righteous vengeance."
 
-- **Og Mandino**
+- **Criss Jami**
 
-_Last updated on: Mon Dec 21 15:38:35 WIB 2026_
+_Last updated on: Tue Dec 22 15:40:32 WIB 2026_
