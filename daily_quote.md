@@ -1,6 +1,6 @@
 ### Quote of the Day 🌟
-> "To seek greatness is the only righteous vengeance."
+> "Lying can never save us from another lie."
 
-- **Criss Jami**
+- **Vaclav Havel**
 
-_Last updated on: Tue Dec 22 15:40:32 WIB 2026_
+_Last updated on: Wed Dec 23 15:33:36 WIB 2026_
