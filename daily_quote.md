@@ -1,6 +1,6 @@
 ### Quote of the Day 🌟
-> "Lying can never save us from another lie."
+> "Against the assault of laughter nothing can stand."
 
-- **Vaclav Havel**
+- **Mark Twain**
 
-_Last updated on: Wed Dec 23 15:33:36 WIB 2026_
+_Last updated on: Thu Dec 24 15:33:04 WIB 2026_
