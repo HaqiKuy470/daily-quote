@@ -1,6 +1,6 @@
 ### Quote of the Day 🌟
-> "Don't hate the player. Change the game."
+> "There is no truth. There is only perception."
 
-- **Steve Harvey**
+- **Gustave Flaubert**
 
-_Last updated on: Fri Dec 25 15:48:26 WIB 2026_
+_Last updated on: Sat Dec 26 15:25:41 WIB 2026_
