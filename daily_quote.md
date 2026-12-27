@@ -1,6 +1,6 @@
 ### Quote of the Day 🌟
-> "There is no truth. There is only perception."
+> "It isn't what you do, but how you do it."
 
-- **Gustave Flaubert**
+- **John Wooden**
 
-_Last updated on: Sat Dec 26 15:25:41 WIB 2026_
+_Last updated on: Sun Dec 27 15:30:54 WIB 2026_
