@@ -1,6 +1,6 @@
 ### Quote of the Day 🌟
-> "It isn't what you do, but how you do it."
+> "The moment you doubt whether you can fly, you cease for ever to be able to do it."
 
-- **John Wooden**
+- **James Matthew Barrie**
 
-_Last updated on: Sun Dec 27 15:30:54 WIB 2026_
+_Last updated on: Mon Dec 28 16:33:31 WIB 2026_
