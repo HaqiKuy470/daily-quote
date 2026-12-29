@@ -1,6 +1,6 @@
 ### Quote of the Day 🌟
-> "The moment you doubt whether you can fly, you cease for ever to be able to do it."
+> "Every second you have on this planet is very precious and it's your responsibility that you're happy."
 
-- **James Matthew Barrie**
+- **Naval Ravikant**
 
-_Last updated on: Mon Dec 28 16:33:31 WIB 2026_
+_Last updated on: Tue Dec 29 16:18:21 WIB 2026_
