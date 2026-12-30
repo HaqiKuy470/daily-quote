@@ -1,6 +1,6 @@
 ### Quote of the Day 🌟
-> "Every second you have on this planet is very precious and it's your responsibility that you're happy."
+> "Give a girl the right shoes, and she can conquer the world."
 
-- **Naval Ravikant**
+- **Bette Midler**
 
-_Last updated on: Tue Dec 29 16:18:21 WIB 2026_
+_Last updated on: Wed Dec 30 16:08:31 WIB 2026_
