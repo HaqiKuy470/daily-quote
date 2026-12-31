@@ -1,6 +1,6 @@
 ### Quote of the Day 🌟
-> "Give a girl the right shoes, and she can conquer the world."
+> "Saying nothing sometimes says the most."
 
-- **Bette Midler**
+- **Emily Dickinson**
 
-_Last updated on: Wed Dec 30 16:08:31 WIB 2026_
+_Last updated on: Thu Dec 31 16:07:20 WIB 2026_
