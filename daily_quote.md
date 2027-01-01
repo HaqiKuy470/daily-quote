@@ -1,6 +1,6 @@
 ### Quote of the Day 🌟
-> "Saying nothing sometimes says the most."
+> "Never let the things you can't do stop you from doing what you can."
 
-- **Emily Dickinson**
+- **Ronald Reagan**
 
-_Last updated on: Thu Dec 31 16:07:20 WIB 2026_
+_Last updated on: Fri Jan  1 16:31:02 WIB 2027_
