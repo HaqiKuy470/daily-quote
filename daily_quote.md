@@ -1,6 +1,6 @@
 ### Quote of the Day 🌟
-> "Never let the things you can't do stop you from doing what you can."
+> "You can't climb the ladder of success with your hands in your pockets."
 
-- **Ronald Reagan**
+- **Arnold Schwarzenegger**
 
-_Last updated on: Fri Jan  1 16:31:02 WIB 2027_
+_Last updated on: Sat Jan  2 15:55:37 WIB 2027_
